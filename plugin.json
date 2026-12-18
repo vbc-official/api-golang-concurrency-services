@@ -1,0 +1,17 @@
+{
+  "name": "api-golang-concurrency-services",
+  "displayName": "Idiomatic Go Backend Services, Context Timeouts, and Channels (Dịch vụ Backend Go Chuẩn mực, Context Timeouts và Channels)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-golang-concurrency-services",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Idiomatic Go Backend Services, Context Timeouts, and Channels | Dịch vụ Backend Go Chuẩn mực, Context Timeouts và Channels - Phát triển dịch vụ backend Go bền bỉ bằng context",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-golang-concurrency-services (Dịch vụ Backend Go Chuẩn mực, Context Timeouts và Channels) to my current task",
+    "Validate inputs and checklist for api-golang-concurrency-services"
+  ]
+}
